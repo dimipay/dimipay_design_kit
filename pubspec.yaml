@@ -1,17 +1,18 @@
 name: dimipay_design_kit
 description: "A design kit for Dimipay. Current version is in Alpha, and used in dimipay v2 application & dimipay pos."
-version: 0.2.0
+version: 0.3.0
 homepage: https://dimipay.io
 
 environment:
-  sdk: '>=3.2.3 <4.0.0'
-  flutter: ">=1.17.0"
+  sdk: ">=3.2.3 <4.0.0"
+  flutter: ">=3.50.1"
 
 dependencies:
   flutter:
     sdk: flutter
-  flutter_svg: ^2.0.9
-  get: ^4.6.6
+  flutter_svg: ^2.5.1
+  get: ^4.7.3
+  material_ui: ^1.11.1
 
 dev_dependencies:
   flutter_test:

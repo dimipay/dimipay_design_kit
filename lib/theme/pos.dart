@@ -1,7 +1,7 @@
 import 'package:dimipay_design_kit/interfaces/dimipay_theme.dart';
 import 'package:dimipay_design_kit/interfaces/dimipay_typography.dart';
 import 'package:dimipay_design_kit/theme/light.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class DPPosTypography extends DPTypography {
   DPPosTypography()
